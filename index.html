@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contador Simples</title>
+    <style>
+        body { text-align: center; font-family: sans-serif; padding-top: 50px; }
+        #numero { font-size: 80px; color: #2ecc71; margin: 20px; }
+        button { 
+            padding: 15px 30px; font-size: 20px; cursor: pointer;
+            background: #34495e; color: white; border: none; border-radius: 8px;
+            transition: 0.3s;
+        }
+        button:hover { background: #2c3e50; transform: scale(1.1); }
+    </style>
+</head>
+<body>
+
+    <div id="numero">0</div>
+    <button onclick="contar()">Clique
+  </button>
+
+    <script>
+        let valor = 0;
+        function contar() {
+            document.getElementById('numero').innerText = ++valor;
+        }
+    </script>
+
+</body>
+</html>
